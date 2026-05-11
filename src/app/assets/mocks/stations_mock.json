@@ -1,0 +1,186 @@
+{
+    "type": "FeatureCollection",
+    "metadata": {
+        "generated_at": "2026-05-05T19:10:02.0000000Z",
+        "excel_url": "/data/stations-mock.xlsx",
+        "total_stations": 5,
+        "excel_size_bytes": 0
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -73.5698,
+                    45.5017
+                ]
+            },
+            "properties": {
+                "Name": "Station Montréal Centre",
+                "brand": "Shell",
+                "Status": "En opération",
+                "Address": "1000 rue Sainte-Catherine O, Montréal",
+                "PostalCode": "H3B 1H1",
+                "Region": "Montréal",
+                "Prices": [
+                    {
+                        "GasType": "Régulier",
+                        "Price": "189.9¢",
+                        "IsAvailable": true
+                    },
+                    {
+                        "GasType": "Super",
+                        "Price": "214.9¢",
+                        "IsAvailable": true
+                    },
+                    {
+                        "GasType": "Diesel",
+                        "Price": "224.9¢",
+                        "IsAvailable": true
+                    }
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -71.2082,
+                    46.8139
+                ]
+            },
+            "properties": {
+                "Name": "Petro-Canada Québec",
+                "brand": "Petro-Canada",
+                "Status": "En opération",
+                "Address": "500 boul. Wilfrid-Hamel, Québec",
+                "PostalCode": "G1M 2R8",
+                "Region": "Capitale-Nationale",
+                "Prices": [
+                    {
+                        "GasType": "Régulier",
+                        "Price": "192.9¢",
+                        "IsAvailable": true
+                    },
+                    {
+                        "GasType": "Super",
+                        "Price": "217.9¢",
+                        "IsAvailable": true
+                    },
+                    {
+                        "GasType": "Diesel",
+                        "Price": "227.9¢",
+                        "IsAvailable": false
+                    }
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -73.7124,
+                    45.6066
+                ]
+            },
+            "properties": {
+                "Name": "Esso Laval",
+                "brand": "Esso",
+                "Status": "En opération",
+                "Address": "3000 boul. Le Carrefour, Laval",
+                "PostalCode": "H7T 2K8",
+                "Region": "Laval",
+                "Prices": [
+                    {
+                        "GasType": "Régulier",
+                        "Price": "185.9¢",
+                        "IsAvailable": true
+                    },
+                    {
+                        "GasType": "Super",
+                        "Price": "210.9¢",
+                        "IsAvailable": true
+                    },
+                    {
+                        "GasType": "Diesel",
+                        "Price": "220.9¢",
+                        "IsAvailable": true
+                    }
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -71.8988,
+                    45.4012
+                ]
+            },
+            "properties": {
+                "Name": "Ultramar Sherbrooke",
+                "brand": "Ultramar",
+                "Status": "En opération",
+                "Address": "1200 rue King O, Sherbrooke",
+                "PostalCode": "J1J 2C3",
+                "Region": "Estrie",
+                "Prices": [
+                    {
+                        "GasType": "Régulier",
+                        "Price": "198.9¢",
+                        "IsAvailable": true
+                    },
+                    {
+                        "GasType": "Super",
+                        "Price": "223.9¢",
+                        "IsAvailable": false
+                    },
+                    {
+                        "GasType": "Diesel",
+                        "Price": "233.9¢",
+                        "IsAvailable": true
+                    }
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -72.5432,
+                    46.3432
+                ]
+            },
+            "properties": {
+                "Name": "Crevier Trois-Rivières",
+                "brand": "Crevier",
+                "Status": "En opération",
+                "Address": "4500 boul. des Forges, Trois-Rivières",
+                "PostalCode": "G8Y 1W5",
+                "Region": "Mauricie",
+                "Prices": [
+                    {
+                        "GasType": "Régulier",
+                        "Price": "191.9¢",
+                        "IsAvailable": true
+                    },
+                    {
+                        "GasType": "Super",
+                        "Price": "216.9¢",
+                        "IsAvailable": true
+                    },
+                    {
+                        "GasType": "Diesel",
+                        "Price": "226.9¢",
+                        "IsAvailable": true
+                    }
+                ]
+            }
+        }
+    ]
+}
